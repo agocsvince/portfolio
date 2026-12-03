@@ -20,6 +20,16 @@ export const defaultData: ProjectTreeData = {
             { title: 'show_v3.mp4', id: 'uuid-282' },
           ],
         },
+        {
+          title: 'szalai',
+          id: 'uuid-29',
+          children: [
+            {
+              title: 'szalai_a38_reel.mp4',
+              id: 'uuid-35',
+            },
+          ],
+        },
         { title: 'gyuris_x_szalai_szin.mov', id: 'uuid-22' },
         {
           title: 'kain',

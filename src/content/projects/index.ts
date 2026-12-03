@@ -22,6 +22,7 @@ import * as uuid244 from './kain/uuid-244';
 import * as uuid245 from './kain/uuid-245';
 import * as uuid281 from './lp/uuid-281';
 import * as uuid282 from './lp/uuid-282';
+import * as uuid35 from './szalai/uuid-35';
 
 export const projectData: Record<ProjectId, ProjectEntry> = {
   [uuid1.id]: { content: uuid1.content },
@@ -47,6 +48,7 @@ export const projectData: Record<ProjectId, ProjectEntry> = {
   [uuid245.id]: { content: uuid245.content },
   [uuid281.id]: { content: uuid281.content },
   [uuid282.id]: { content: uuid282.content },
+  [uuid35.id]: { content: uuid35.content },
 };
 
 export { defaultData } from './tree';
