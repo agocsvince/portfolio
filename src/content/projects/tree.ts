@@ -25,7 +25,7 @@ export const defaultData: ProjectTreeData = {
           id: 'uuid-29',
           children: [
             {
-              title: 'szalai_a38_reel.mp4',
+              title: 'szalai_a38_aftermovie.mp4',
               id: 'uuid-35',
             },
           ],
