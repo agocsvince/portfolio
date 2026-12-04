@@ -65,7 +65,15 @@ export const defaultData: ProjectTreeData = {
     {
       title: 'photo',
       id: 'uuid-3',
-      children: [{ title: 'all.jpg', id: 'uuid-31' }],
+      children: [
+        { title: 'all.jpg', id: 'uuid-31' },
+        {
+          title: 'tomato-harvest.webp',
+          id: 'uuid-32',
+        },
+        { title: 'chinatown.webp', id: 'uuid-33' },
+        { title: 'szalai_plazs.jpg', id: 'uuid-34' },
+      ],
     },
     {
       title: 'website',
