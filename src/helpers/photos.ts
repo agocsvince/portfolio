@@ -752,3 +752,218 @@ export const keresztPhotos: Record<number, photoType[]> = {
     },
   ],
 };
+
+export const tomatoGardenPhotos: photoType[] = [
+  {
+    id: 'photo-tomato-garden-000022400011-jpg',
+    alt: '000022400011',
+    title: '000022400011',
+    asset: {
+      fileName: '000022400011.jpg',
+      url: '/assets/photos/tomato-garden/000022400011.jpg',
+      width: 6774,
+      height: 4492,
+      thumbnailSrc: '/assets/photos/thumbnails/tomato-garden/000022400011.jpg',
+    },
+  },
+  {
+    id: 'photo-tomato-garden-000022400013-jpg',
+    alt: '000022400013',
+    title: '000022400013',
+    isFullWidth: true,
+    asset: {
+      fileName: '000022400013.jpg',
+      url: '/assets/photos/tomato-garden/000022400013.jpg',
+      width: 6774,
+      height: 4492,
+      thumbnailSrc: '/assets/photos/thumbnails/tomato-garden/000022400013.jpg',
+    },
+  },
+  {
+    id: 'photo-tomato-garden-000022400010-jpg',
+    alt: '000022400010',
+    title: '000022400010',
+    asset: {
+      fileName: '000022400010.jpg',
+      url: '/assets/photos/tomato-garden/000022400010.jpg',
+      width: 6774,
+      height: 4492,
+      thumbnailSrc: '/assets/photos/thumbnails/tomato-garden/000022400010.jpg',
+    },
+  },
+  {
+    id: 'photo-tomato-garden-000022400012-jpg',
+    alt: '000022400012',
+    title: '000022400012',
+    asset: {
+      fileName: '000022400012.jpg',
+      url: '/assets/photos/tomato-garden/000022400012.jpg',
+      width: 6774,
+      height: 4492,
+      thumbnailSrc: '/assets/photos/thumbnails/tomato-garden/000022400012.jpg',
+    },
+  },
+];
+
+export const chinatownPhotos: photoType[] = [
+  {
+    id: 'photo-chinatown-000022400001-jpg',
+    alt: '000022400001',
+    title: '000022400001',
+    asset: {
+      fileName: '000022400001.jpg',
+      url: '/assets/photos/chinatown/000022400001.jpg',
+      width: 6595,
+      height: 4373,
+      thumbnailSrc: '/assets/photos/thumbnails/chinatown/000022400001.jpg',
+    },
+  },
+  {
+    id: 'photo-chinatown-000022400006-jpg',
+    alt: '000022400006',
+    title: '000022400006',
+    asset: {
+      fileName: '000022400006.jpg',
+      url: '/assets/photos/chinatown/000022400006.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/chinatown/000022400006.jpg',
+    },
+  },
+  {
+    id: 'photo-chinatown-000022400003-jpg',
+    alt: '000022400003',
+    title: '000022400003',
+    asset: {
+      fileName: '000022400003.jpg',
+      url: '/assets/photos/chinatown/000022400003.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/chinatown/000022400003.jpg',
+    },
+  },
+  {
+    id: 'photo-chinatown-000022400002-jpg',
+    alt: '000022400002',
+    title: '000022400002',
+    asset: {
+      fileName: '000022400002.jpg',
+      url: '/assets/photos/chinatown/000022400002.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/chinatown/000022400002.jpg',
+    },
+  },
+  {
+    id: 'photo-chinatown-000022400007-jpg',
+    alt: '000022400007',
+    title: '000022400007',
+    asset: {
+      fileName: '000022400007.jpg',
+      url: '/assets/photos/chinatown/000022400007.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/chinatown/000022400007.jpg',
+    },
+  },
+];
+
+export const szalaiPlazsPhotos: photoType[] = [
+  {
+    id: 'photo-szalai-plazs-000022410022-jpg',
+    alt: '000022410022',
+    title: '000022410022',
+    asset: {
+      fileName: '000022410022.jpg',
+      url: '/assets/photos/szalai-plazs/000022410022.jpg',
+      width: 6703,
+      height: 4445,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410022.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410030-jpg',
+    alt: '000022410030',
+    title: '000022410030',
+    isFullWidth: true,
+    asset: {
+      fileName: '000022410030.jpg',
+      url: '/assets/photos/szalai-plazs/000022410030.jpg',
+      width: 6774,
+      height: 4492,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410030.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410018-jpg',
+    alt: '000022410018',
+    title: '000022410018',
+    asset: {
+      fileName: '000022410018.jpg',
+      url: '/assets/photos/szalai-plazs/000022410018.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410018.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410026-jpg',
+    alt: '000022410026',
+    title: '000022410026',
+    asset: {
+      fileName: '000022410026.jpg',
+      url: '/assets/photos/szalai-plazs/000022410026.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410026.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410027-jpg',
+    alt: '000022410027',
+    title: '000022410027',
+    asset: {
+      fileName: '000022410027.jpg',
+      url: '/assets/photos/szalai-plazs/000022410027.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410027.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410028-jpg',
+    alt: '000022410028',
+    title: '000022410028',
+    asset: {
+      fileName: '000022410028.jpg',
+      url: '/assets/photos/szalai-plazs/000022410028.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410028.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410016-jpg',
+    alt: '000022410016',
+    title: '000022410016',
+    asset: {
+      fileName: '000022410016.jpg',
+      url: '/assets/photos/szalai-plazs/000022410016.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410016.jpg',
+    },
+  },
+  {
+    id: 'photo-szalai-plazs-000022410029-jpg',
+    alt: '000022410029',
+    title: '000022410029',
+    asset: {
+      fileName: '000022410029.jpg',
+      url: '/assets/photos/szalai-plazs/000022410029.jpg',
+      width: 4492,
+      height: 6774,
+      thumbnailSrc: '/assets/photos/thumbnails/szalai-plazs/000022410029.jpg',
+    },
+  },
+];
